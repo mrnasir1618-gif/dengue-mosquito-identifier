@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dengue Mosquito Identifier</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Dengue Mosquito Identifier</h1>
+            <p>AI-Based Mosquito Image Classification</p>
+        </header>
+
+        <main class="upload-box">
+
+            <h2>Identify Mosquito</h2>
+
+            <p>Upload a mosquito image to analyze it.</p>
+
+            <input
+                type="file"
+                id="imageUpload"
+                accept="image/*"
+            >
+
+            <div class="image-area">
+                <img id="preview" alt="Mosquito Preview">
+            </div>
+
+            <button id="analyzeBtn" disabled>
+                Analyze Image
+            </button>
+
+            <div id="result">
+                <h3>Analysis Result</h3>
+                <p id="prediction">No analysis yet.</p>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>AI Mosquito Identification Project</p>
+        </footer>
+
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@latest/dist/tf.min.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@latest/dist/teachablemachine-image.min.js"></script>
+
+<script src="script.js"></script>
+
+</body>
+</html>
